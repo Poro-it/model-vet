@@ -1,5 +1,5 @@
 # Installed inside the tools image (Containerfile). The host side (vet.py) needs only Python 3.9+ stdlib.
 gguf==0.17.1
-picklescan==0.0.26
+picklescan==1.0.4
 jinja2==3.1.6
 numpy==2.2.6
